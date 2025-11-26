@@ -1,0 +1,10 @@
+[
+  {
+    "label": "Debug file",
+    "adapter": "rdbg",
+    "request": "launch",
+    "command": "ruby",
+    "args": ["\"$ZED_RELATIVE_FILE\""],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
